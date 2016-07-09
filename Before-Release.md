@@ -21,3 +21,4 @@ Test the following:
 * Check auth
 * Private post
 * Direct link to edit mode
+* Test printing
